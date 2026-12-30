@@ -1,0 +1,44 @@
+{
+  "bsonType": "object",
+  "description": "每日学习日志表：每个用户每天一条，用于统计与连续打卡",
+  "required": ["user_id", "date"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "日志 ID"
+    },
+    "user_id": {
+      "bsonType": "string",
+      "description": "所属用户 _id"
+    },
+    "date": {
+      "bsonType": "string",
+      "description": "日期字符串 YYYY-MM-DD，按北京时间划分"
+    },
+    "new_count": {
+      "bsonType": "int",
+      "description": "当日新学单词数",
+      "defaultValue": 0
+    },
+    "review_count": {
+      "bsonType": "int",
+      "description": "当日复习作答次数",
+      "defaultValue": 0
+    },
+    "correct_count": {
+      "bsonType": "int",
+      "description": "当日答对次数",
+      "defaultValue": 0
+    },
+    "wrong_count": {
+      "bsonType": "int",
+      "description": "当日答错次数",
+      "defaultValue": 0
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "bsonType": "object",
+  "description": "单词表，属于某本词书",
+  "required": ["book_id", "word", "meaning"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "单词 ID，例如 cet4_01"
+    },
+    "book_id": {
+      "bsonType": "string",
+      "description": "所属词书 _id"
+    },
+    "word": {
+      "bsonType": "string",
+      "description": "英文单词"
+    },
+    "phonetic": {
+      "bsonType": "string",
+      "description": "音标"
+    },
+    "meaning": {
+      "bsonType": "string",
+      "description": "中文释义"
+    },
+    "example": {
+      "bsonType": "string",
+      "description": "英文例句"
+    },
+    "example_cn": {
+      "bsonType": "string",
+      "description": "例句中文翻译"
+    },
+    "order": {
+      "bsonType": "int",
+      "description": "词书内顺序，学习新词时按此升序"
+    }
+  }
+}

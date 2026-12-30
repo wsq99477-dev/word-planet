@@ -1,0 +1,46 @@
+{
+  "bsonType": "object",
+  "description": "用户表，仅允许 study-api 云对象读写（clientDB 全部关闭）",
+  "required": ["username", "salt", "password_hash"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "用户 ID，系统自动生成"
+    },
+    "username": {
+      "bsonType": "string",
+      "description": "登录用户名，3-20 位字母、数字或下划线，业务上唯一",
+      "trim": "both"
+    },
+    "nickname": {
+      "bsonType": "string",
+      "description": "昵称，1-20 个字"
+    },
+    "salt": {
+      "bsonType": "string",
+      "description": "密码盐值，随机 16 字节 hex"
+    },
+    "password_hash": {
+      "bsonType": "string",
+      "description": "sha256(salt + ':' + password) 的结果，不保存明文密码"
+    },
+    "daily_goal": {
+      "bsonType": "int",
+      "description": "每日新词目标，5-100",
+      "defaultValue": 20
+    },
+    "current_book_id": {
+      "bsonType": "string",
+      "description": "当前选中的词书 _id"
+    },
+    "created_at": {
+      "bsonType": "timestamp",
+      "description": "注册时间，毫秒时间戳"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "word_books": {
+    "data": [
+      { "_id": "book_cet4", "name": "四级核心词汇", "description": "大学英语四级考试大纲词汇，音标与释义来自墨墨背单词。", "level": "CET-4", "order": 1 },
+      { "_id": "book_cet6", "name": "六级核心词汇", "description": "大学英语六级考试大纲词汇，音标与释义来自墨墨背单词。", "level": "CET-6", "order": 2 },
+      { "_id": "book_kaoyan", "name": "考研高频词汇", "description": "考研英语大纲词汇，音标与释义来自墨墨背单词。", "level": "考研", "order": 3 }
+    ]
+  },
+  "words": {
+    "data": []
+  },
+  "users": {
+    "data": []
+  },
+  "user_word_progress": {
+    "data": []
+  },
+  "study_logs": {
+    "data": []
+  }
+}

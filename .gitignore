@@ -1,0 +1,23 @@
+# 依赖与构建产物
+node_modules/
+unpackage/
+dist/
+
+# HBuilderX 本地配置
+.hbuilderx/
+
+# 隐私凭据与本地缓存（切勿提交到仓库）
+scripts/.maimemo-token
+scripts/.cache/
+uniCloud-alipay/cloudfunctions/*/maimemo-token.json
+
+# 报告用附件与生成物（不属于源码）
+report-assets/
+*.docx
+~$*
+
+# 通用
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

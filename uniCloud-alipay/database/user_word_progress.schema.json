@@ -1,0 +1,61 @@
+{
+  "bsonType": "object",
+  "description": "用户单词学习进度表：每个用户对每个单词仅一条记录",
+  "required": ["user_id", "word_id", "book_id", "level"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "进度记录 ID"
+    },
+    "user_id": {
+      "bsonType": "string",
+      "description": "所属用户 _id，必须来自服务端解析的 token"
+    },
+    "book_id": {
+      "bsonType": "string",
+      "description": "单词所属词书 _id"
+    },
+    "word_id": {
+      "bsonType": "string",
+      "description": "单词 _id"
+    },
+    "level": {
+      "bsonType": "int",
+      "description": "记忆等级 0-5，5 表示已掌握",
+      "minimum": 0,
+      "maximum": 5,
+      "defaultValue": 0
+    },
+    "right_count": {
+      "bsonType": "int",
+      "description": "累计答对次数",
+      "defaultValue": 0
+    },
+    "wrong_count": {
+      "bsonType": "int",
+      "description": "累计答错次数",
+      "defaultValue": 0
+    },
+    "created_at": {
+      "bsonType": "timestamp",
+      "description": "首次学习时间，毫秒时间戳"
+    },
+    "updated_at": {
+      "bsonType": "timestamp",
+      "description": "最近更新时间，毫秒时间戳"
+    },
+    "last_review_at": {
+      "bsonType": "timestamp",
+      "description": "最近一次作答时间，毫秒时间戳"
+    },
+    "next_review_at": {
+      "bsonType": "timestamp",
+      "description": "下次复习时间，毫秒时间戳；小于等于当前时间即进入待复习队列"
+    }
+  }
+}

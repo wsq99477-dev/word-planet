@@ -1,0 +1,32 @@
+{
+  "bsonType": "object",
+  "description": "词书表，由 db_init.json 初始化，客户端只读逻辑全部经云对象返回",
+  "required": ["name"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "词书 ID，例如 book_cet4"
+    },
+    "name": {
+      "bsonType": "string",
+      "description": "词书名称"
+    },
+    "description": {
+      "bsonType": "string",
+      "description": "词书简介"
+    },
+    "level": {
+      "bsonType": "string",
+      "description": "标签，如 CET-4、考研"
+    },
+    "order": {
+      "bsonType": "int",
+      "description": "展示排序，升序"
+    }
+  }
+}
